@@ -26,7 +26,7 @@
     "lisa.sync": "^1.1.5",
     "lisa.unzip.js": "^1.0.0",
     "lisa.utils": "^2.3.0",
-    "yauzl": "^2.10.0"
+    "yauzl": "^3.2.1"
   },
   "devDependencies": {}
 }
